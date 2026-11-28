@@ -21,6 +21,9 @@ A portfolio project that demonstrates work with React, TypeScript and native Bro
 - **Web Speech API** (speech recognition)
 - **Clipboard API + localStorage** (clipboard)
 
+<img width="1286" height="597" alt="image" src="https://github.com/user-attachments/assets/16366c6c-ec57-4ae8-a875-177a96998f7a" />
+
+
 ## Architecture
 
 All work with browser APIs is isolated from UI in custom hooks:
