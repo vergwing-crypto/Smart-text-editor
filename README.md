@@ -1,26 +1,26 @@
-# 📝 Smart Text Editor
+# Smart Text Editor
 
-Умный веб-редактор текста с живой статистикой, голосовым вводом и умным буфером обмена.
-Портфолио-проект, демонстрирующий работу с React, TypeScript и нативными Browser API без тяжёлых зависимостей.
+Smart web editor of text with live statistics, voice input and smart clipboard.
+A portfolio project that demonstrates work with React, TypeScript and native Browser API without heavy dependencies.
 
-🔗 **Live Demo:** [ссылка-появится-после-деплоя]
+ **Demo:** 
 
-## ✨ Возможности
+## Opportunities
 
-- 📊 **Живая статистика:** символы, слова, предложения и время чтения — пересчёт при каждом нажатии клавиши
-- 🎤 **Голосовой ввод:** диктовка текста через Web Speech API
-- 🛡 **Graceful Degradation:** если серверы распознавания речи недоступны (ошибка сети), включается Demo Mode — симуляция диктовки
-- 📋 **Умный буфер обмена:** история до 20 элементов с сохранением в localStorage и вставкой в один клик
-- ⚡ **Производительность:** статистика через `useMemo`, логика вынесена в кастомные хуки
+- **Live statistics:** symbols, words, sentences and reading time - recalculation at each keystroke
+- **Voice input:** dictating text through the Web Speech API
+- **Graceful Degradation:** if speech recognition servers are not available (network error), Demo Mode is enabled — dictation simulation
+- **Smart clipboard:** history of up to 20 elements with save in localStorage and single-click insert
+- **Productivity:** statistics via `useMemo`, logic is put into custom hooks
 
-## 🛠 Технологический стек
+## Technological Stack
 
 - **React 18 + TypeScript**
-- **Vite** (сборка)
-- **Tailwind CSS** (стилизация)
-- **Web Speech API** (распознавание речи)
-- **Clipboard API + localStorage** (буфер обмена)
+- **Vite** (assembly)
+- **Tailwind CSS** (stylization)
+- **Web Speech API** (speech recognition)
+- **Clipboard API + localStorage** (clipboard)
 
-## 🏗 Архитектура
+## Architecture
 
-Вся работа с браузерными API изолирована от UI в кастомные хуки:
+All work with browser APIs is isolated from UI in custom hooks:
