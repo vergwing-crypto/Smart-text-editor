@@ -4,7 +4,7 @@ Smart web editor of text with live statistics, voice input and smart clipboard.
 A portfolio project that demonstrates work with React, TypeScript and native Browser API without heavy dependencies.
 It is better to test and verify using the Google browser.
 
- **Demo:** https://smart-texteditor.netlify.app/
+ **Demo:** 
 
 ## Opportunities
 
