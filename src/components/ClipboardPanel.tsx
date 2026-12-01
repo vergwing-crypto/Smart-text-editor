@@ -20,34 +20,34 @@ export const ClipboardPanel = ({
     <div className="mt-6 p-4 bg-white border border-slate-300 rounded-xl dark:bg-slate-800 dark:border-slate-700">
       <div className="flex flex-wrap justify-between items-center gap-3 mb-4">
         <h2 className="text-xl font-bold text-blue-600 dark:text-blue-400">
-          📋 Буфер обмена
+          &#128203; Буфер обмена
         </h2>
         <div className="flex gap-2">
           <button
             onClick={onPaste}
             className="px-3 py-1 text-sm bg-green-600 hover:bg-green-500 text-white rounded-lg transition"
           >
-            Вставить из буфера
+            Вставить из буфера &#128221;
           </button>
           {history.length > 0 && (
             <button
               onClick={onClear}
               className="px-3 py-1 text-sm bg-red-600 hover:bg-red-500 text-white rounded-lg transition"
             >
-              Очистить
+              Очистить &#128465;
             </button>
           )}
           <button
             onClick={onClose}
             className="px-3 py-1 text-sm bg-slate-200 hover:bg-slate-300 text-slate-800 dark:bg-gray-600 dark:hover:bg-gray-500 dark:text-white rounded-lg transition"
           >
-            Закрыть
+            Закрыть &#10006;
           </button>
         </div>
       </div>
       {error && (
         <div className="mb-3 p-2 bg-red-100 border border-red-400 text-red-700 dark:bg-red-900/30 dark:border-red-500/50 dark:text-red-400 rounded text-sm">
-          ⚠️ {error}
+          &#9888; {error}
         </div>
       )}
       {history.length === 0 ? (
