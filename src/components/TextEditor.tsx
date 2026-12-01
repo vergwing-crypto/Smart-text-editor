@@ -118,7 +118,7 @@ const TextEditor = () => {
               title="Переключить тему"
               className="px-4 py-2 rounded-lg bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 transition"
             >
-              {isDark ? "☀️" : "🌙"}
+              {isDark ? "🌞" : "🌛"}
             </button>
 
             <button
@@ -166,14 +166,14 @@ const TextEditor = () => {
               onClick={handleCopySelected}
               className="px-4 py-2 text-sm bg-slate-200 hover:bg-slate-300 text-slate-800 dark:bg-gray-700 dark:hover:bg-gray-600 dark:text-white rounded-lg transition"
             >
-              Копировать
+              &#128190; Копировать
             </button>
             {text.length > 0 && (
               <button
                 onClick={handleClear}
                 className="px-4 py-2 text-sm bg-red-600 hover:bg-red-500 text-white rounded-lg transition"
               >
-                Очистить
+                &#128499; Очистить
               </button>
             )}
           </div>
@@ -188,13 +188,13 @@ const TextEditor = () => {
         {/* Ошибка и Демо-режим */}
         {error && (
           <div className="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 dark:bg-red-900/30 dark:border-red-500/50 dark:text-red-400 rounded-lg text-sm flex flex-col gap-3">
-            <span>⚠️ {error}</span>
+            <span>&#9888; {error}</span>
             {error.includes("сети") && (
               <button
                 onClick={simulateVoiceInput}
                 className="self-start px-4 py-2 bg-purple-600 hover:bg-purple-500 text-white rounded-lg text-xs font-medium transition"
               >
-                🤖 Симулировать голос (Demo Mode)
+                &#128511; Симулировать голос (Demo Mode)
               </button>
             )}
           </div>
